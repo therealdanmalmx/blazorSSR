@@ -17,4 +17,4 @@ namespace blazorSSR.Data
         public DbSet<BlogPost> BlogPosts => Set<BlogPost>();
 
     }
-}
+} 
